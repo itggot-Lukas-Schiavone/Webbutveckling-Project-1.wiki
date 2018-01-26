@@ -1,3 +1,17 @@
+# 2018-01-26
+
+## Vad har jag gjort idag
+* Gjort en prototyp av hur hemsidan ska se ut
+
+## Vad har jag lärt mig/ Var var svårt
+* Jag har lärt mig att få in fonts från nätet
+* Vad var svårt: Hemsidan såg inte ut som den skulle, men det var min mobil som det var problem med
+
+## Vad ska jag göra nästa gång
+* Finslipa hemsidan och ändra utseendet på den
+
+
+
 # 2018-01-19
 
 ## Vad har jag gjort idag
