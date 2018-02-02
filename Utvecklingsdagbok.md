@@ -1,3 +1,14 @@
+# 2018-02-02
+
+## Vad har jag gjort idag
+* Lade till bakgrundsbild och logo
+
+## Vad har jag lärt mig/ vad var svårt
+* Hade problem med att få logon att vara rätt storlek och sitta på rätt plats
+
+## Vad ska jag göra nästa gång
+* Fortsätta att finslipa hemsidan, kanske göra lite med javascript
+
 # 2018-01-26
 
 ## Vad har jag gjort idag
