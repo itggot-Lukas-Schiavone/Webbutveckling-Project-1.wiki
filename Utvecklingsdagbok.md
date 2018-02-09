@@ -1,3 +1,14 @@
+# 2018-02-09
+
+## Vad har jag gjort idag
+* Finslipat hemsidan och lade till ett javascripts
+
+## Vad har jag lärt mig/Vad var svårt
+* Jag hade mycket problem med att få javascriptet att fungera och var tvungen att ändra strukturen i mitt dokument
+
+## Vad ska jag göra nästa gång?
+* Arbeta med menyn
+
 # 2018-02-02
 
 ## Vad har jag gjort idag
