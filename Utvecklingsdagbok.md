@@ -1,3 +1,15 @@
+
+# 2018-03-02
+
+## Vad har jag gjort idag
+* Fixat ett problem med menyn
+
+## Vad har jag lärt mig/Vad var svårt
+* Ingenting fungerade
+
+## Vad ska jag göra nästa gång?
+* Göra klart menyn
+
 # 2018-02-09
 
 ## Vad har jag gjort idag
