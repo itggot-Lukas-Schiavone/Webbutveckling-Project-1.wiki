@@ -1,4 +1,15 @@
 
+# 2018-03-06
+## Vad har jag gjort idag
+* Ändrat hur hur jag har mina grids
+
+## Vad har jag lärt mig/Vad var svårt
+* En ny grid jag skapade i menyn fungerade inte av okänd anledning
+
+## Vad ska jag göra nästa gång
+* Fixa gridden så att jag kan förbättra menyn och lägga in lite photoshoppade bilder
+
+
 # 2018-03-02
 
 ## Vad har jag gjort idag
