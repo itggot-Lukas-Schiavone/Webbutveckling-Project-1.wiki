@@ -1,3 +1,13 @@
+# 2018-03-23
+## Vad har jag gjort idag
+* Fixat stasis till hemsidan och skapat en delhemsida
+
+## Vad har jag lärt mig/Vad var svårt
+* Jag hade problem med photoshop
+
+## Vad ska jag göra nästa gång
+* Göra klart delhemsidan och photoshoppa någonting
+
 
 # 2018-03-06
 ## Vad har jag gjort idag
